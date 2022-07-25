@@ -8,10 +8,11 @@
 # Audio Assets Standards & Guidelines
 -
 
-# Project Folder Hierarchy
+# Project Folder Hierarchy (https://drive.google.com/drive/folders/1v_ifVe4QQEIZ_yoBUjPkU-nN0k5wO-sw)
 - Run White
   - Art
     - Models
   - Audio
     - SFX
     - BGM
+
