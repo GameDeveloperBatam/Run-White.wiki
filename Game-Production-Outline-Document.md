@@ -14,6 +14,7 @@ Link Gdrive : https://drive.google.com/drive/folders/1v_ifVe4QQEIZ_yoBUjPkU-nN0k
 
 # Audio Assets Standards & Guidelines
   - Format : .wav
+    (Best practice dari Unity)
 
 # Plugins & Tooling Specifications
   - None
