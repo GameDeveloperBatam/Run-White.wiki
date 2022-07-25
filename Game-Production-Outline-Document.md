@@ -1,5 +1,6 @@
 # Audio Software Specifications
 - Audacity 3.1.3
+- (Software to make 8bits music)
 
 # Project Folder Hierarchy
 Link Gdrive : https://drive.google.com/drive/folders/1v_ifVe4QQEIZ_yoBUjPkU-nN0k5wO-sw
