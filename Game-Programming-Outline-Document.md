@@ -2,7 +2,7 @@
 
 Unity 2020.3.0f1 LTS Release.
 
-Link Download using:
+Link Download:
 - [Unity Hub](unityhub://2020.3.0f1/c7b5465681fb). if can't click, copy `unityhub://2020.3.0f1/c7b5465681fb` and paste to browser. <br>
   make sure Unity Hub already installed on Desktop.
 - [Download (Win)](https://download.unity3d.com/download_unity/c7b5465681fb/UnityDownloadAssistant-2020.3.0f1.exe) 
