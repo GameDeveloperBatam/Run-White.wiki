@@ -42,7 +42,54 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 - none
 
 # Engine Project Folder Hierarchy
+- none
 
 # Coding Standards & Guidelines
 
+### [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+
+Coding conventions serve the following purposes:
+- They create a consistent look to the code, so that readers can focus on content, not layout.
+- They enable readers to understand the code more quickly by making assumptions based on previous experience.
+- They facilitate copying, changing, and maintaining the code.
+- They demonstrate C# best practices.
+
+#### Naming conventions
+
+There are several naming conventions to consider when writing C# code.
+
+In the following examples, any of the guidance pertaining to elements marked public is also applicable when working with protected and protected internal elements, all of which are intended to be visible to external callers.
+
+##### Pascal case
+Use pascal casing ("PascalCasing") when naming a `class`, or `struct`.
+
+```cs
+public class GameManager
+{
+}
+```
+```cs
+public struct NetworkMessage
+{
+}
+```
+
+When naming an `interface`, use pascal casing in addition to prefixing the name with an `I`. This clearly indicates to consumers that it's an `interface`.
+
+```cs
+public interface IDamageable
+{
+}
+```
+
+When naming `public` members of types, such as fields, properties, events, methods, and local functions, use pascal casing.
+
+```cs
+public class TimeManager
+{
+    public bool IsTicked;
+}
+```
+
 # Project Setup Documentation
+- none
