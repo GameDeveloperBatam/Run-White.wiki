@@ -46,7 +46,7 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 
 # Coding Standards & Guidelines
 
-### [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+## [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
 
 Coding conventions serve the following purposes:
 - They create a consistent look to the code, so that readers can focus on content, not layout.
@@ -54,13 +54,13 @@ Coding conventions serve the following purposes:
 - They facilitate copying, changing, and maintaining the code.
 - They demonstrate C# best practices.
 
-#### Naming conventions
+### Naming conventions
 
 There are several naming conventions to consider when writing C# code.
 
 In the following examples, any of the guidance pertaining to elements marked public is also applicable when working with protected and protected internal elements, all of which are intended to be visible to external callers.
 
-##### Pascal case
+#### Pascal case
 Use pascal casing ("PascalCasing") when naming a `class`, or `struct`.
 
 ```cs
