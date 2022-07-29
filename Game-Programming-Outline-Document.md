@@ -39,6 +39,7 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 - Exported Android Gradle projects require Android Studio 3.4 and later to build
 
 # Plugins & Tooling Specifications
+- none
 
 # Engine Project Folder Hierarchy
 
