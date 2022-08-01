@@ -32,13 +32,14 @@ Asian
 ## User Interface Flow
 
 ## Player Controls
-W A S D to move 
-Shift to run
-E to Interact
+* W A S D to move 
+* Shift to run
+* E to Interact
 
 # Game Elements
 
 ## Story
+Ella, a little snake who got lost because of the disaster that attacked her village. he must search for the village and its family who disappeared.
 
 ## Characters
 ### Ella
