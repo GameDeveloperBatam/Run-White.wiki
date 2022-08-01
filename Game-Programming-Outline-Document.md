@@ -168,6 +168,23 @@ public T ExampleMethod<T>(int exampleValue, bool haveValue)
 }
 ```
 
+### Comments conventions
+
+Comments above methods should always use C# summaries, type three /// to generate them:
+
+```cs
+public class ExampleManager : MonoBehaviour
+{
+    /// <summary>
+    /// This is where we make a comment explaining the usefulness of the Start() method.
+    /// </summary>
+    private void Start()
+    {
+        // Code here
+    }
+}
+```
+
 ## [C# Coding Style](https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md)
 
 1. We use [Allman style](http://en.wikipedia.org/wiki/Indent_style#Allman_style) braces, where each brace begins on a new line. A single line statement block can go without braces but the block must be properly indented on its own line and must not be nested in other statement blocks that use braces (See rule 13 for more details). One exception is that a `using` statement is permitted to be nested within another using statement by starting on the following line at the same indentation level, even if the nested `using` contains a controlled block.
