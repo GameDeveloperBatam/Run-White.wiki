@@ -77,7 +77,7 @@ public struct NetworkMessage
 When naming an `interface`, use pascal casing in addition to prefixing the name with an `I`. This clearly indicates to consumers that it's an `interface`.
 
 ```cs
-public interface IDamageAble
+public interface IWorkerQueue
 {
 }
 ```
@@ -91,7 +91,7 @@ public class ExampleManager
     public bool IsBoolean;
 
     // An property
-    public IDamageAble DamageAble { get; set; }
+    public IWorkerQueue WorkerQueue { get; set; }
 
     // An event
     public event Action OnAttack;
@@ -113,7 +113,7 @@ Use camel casing ("camelCasing") when naming `private` or `internal` fields, and
 ```cs
 public class ExampleManager
 {
-    private IDamageAble _damageAble;
+    private IWorkerQueue _workerQueue;
 }
 ```
 
@@ -122,7 +122,7 @@ When working with `static` fields that are `private` or `internal`, use the `s_`
 ```cs
 public class ExampleManager
 {
-    private static IDamageAble s_damageAble;
+    private static IWorkerQueue s_workerQueue;
 }
 ```
 
