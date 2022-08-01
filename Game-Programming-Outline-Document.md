@@ -170,7 +170,7 @@ public T ExampleMethod<T>(int exampleValue, bool haveValue)
 
 ### Comments conventions
 
-Comments above methods should always use C# summaries, type three /// to generate them:
+Comments should always use C# summaries, type three /// to generate them:
 
 ```cs
 public class ExampleManager : MonoBehaviour
@@ -184,6 +184,8 @@ public class ExampleManager : MonoBehaviour
     }
 }
 ```
+
+
 
 ## [C# Coding Style](https://github.com/dotnet/runtime/blob/main/docs/coding-guidelines/coding-style.md)
 
