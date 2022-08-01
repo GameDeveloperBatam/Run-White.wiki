@@ -121,16 +121,24 @@ When naming `public` members of types, such as fields, properties, events, metho
 ```cs
 public class ExampleManager
 {
-    // A public field.
+    /// <summary>
+    /// A public field.
+    /// </summary>
     public bool IsBoolean;
 
-    // An property
+    /// <summary>
+    /// An property
+    /// </summary>
     public IWorkerQueue WorkerQueue { get; set; }
 
-    // An event
+    /// <summary>
+    /// An event
+    /// </summary>
     public event Action OnAttack;
 
-    // Method
+    /// <summary>
+    /// Method
+    /// </summary>
     public void ExampleMethod()
     {
         // Local function
