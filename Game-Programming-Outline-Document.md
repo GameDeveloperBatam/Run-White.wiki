@@ -77,7 +77,7 @@ public struct NetworkMessage
 When naming an `interface`, use pascal casing in addition to prefixing the name with an `I`. This clearly indicates to consumers that it's an `interface`.
 
 ```cs
-public interface IDamageable
+public interface IDamageAble
 {
 }
 ```
@@ -85,11 +85,56 @@ public interface IDamageable
 When naming `public` members of types, such as fields, properties, events, methods, and local functions, use pascal casing.
 
 ```cs
-public class TimeManager
+public class ExampleManager
 {
-    public bool IsTicked;
+    // A public field.
+    public bool IsBoolean;
+
+    // An property
+    public IDamageAble DamageAble { get; set; }
+
+    // An event
+    public event Action OnAttack;
+
+    // Method
+    public void ExampleMethod()
+    {
+        // Local function
+        void LocalFunction()
+        {
+        }
+    }
 }
 ```
+
+#### Camel case
+Use camel casing ("camelCasing") when naming `private` or `internal` fields, and prefix them with `_`.
+
+```cs
+public class ExampleManager
+{
+    private IDamageAble _damageAble;
+}
+```
+
+When working with `static` fields that are `private` or `internal`, use the `s_` prefix.
+
+```cs
+public class ExampleManager
+{
+    private static IDamageAble s_damageAble;
+}
+```
+
+When writing method parameters, use camel casing.
+
+```cs
+public T ExampleMethod<T>(int exampleValue, bool haveValue)
+{
+}
+```
+
+
 
 # Project Setup Documentation
 - none
