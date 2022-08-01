@@ -46,7 +46,7 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 
 # Coding Standards & Guidelines
 
-## [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions)
+## [C# Coding Conventions](https://docs.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions){:target="_blank"}
 
 Coding conventions serve the following purposes:
 - They create a consistent look to the code, so that readers can focus on content, not layout.
@@ -134,6 +134,9 @@ public T ExampleMethod<T>(int exampleValue, bool haveValue)
 }
 ```
 
+### Coding Style
+
+1. We use <a href="http://en.wikipedia.org/wiki/Indent_style#Allman_style" target="_blank">Allman style</a>
 
 
 # Project Setup Documentation
