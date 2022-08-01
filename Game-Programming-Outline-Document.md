@@ -56,12 +56,12 @@ Assets
 |       +---UI
 |   \---Textures
 |   \---VFXs
-+---Data
++---Data                # contains ScriptableObjects
 |   +---Gameplay
 |   +---UI
 +---Editor
-+---External
-+---Plugins
++---External            # contains third party plugins
++---Plugins             # contains native scripts.
 +---Prefabs
 +---Scenes
 +---Scripts
