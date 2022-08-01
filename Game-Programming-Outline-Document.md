@@ -65,8 +65,11 @@ Assets
 +---Prefabs
 +---Scenes
 +---Scripts
-|   \---Gameplay
-|   \---UI
+|   \---Runtime
+|       +---Gameplay
+|       +---UI
+|   \---Helpers
+|   \---Test
 +---ScriptTemplates
 +---Shaders
 +---Sounds
