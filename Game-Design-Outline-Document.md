@@ -19,10 +19,13 @@ Asian
 - Inventory
 
 ## Core Game Play
-- Find Quest 
-- Begin Quest
+![image](https://user-images.githubusercontent.com/58301147/182114400-73bd2e12-d2b1-4fbc-bd44-49225192a234.png)
+- Find & Begin Quest
+> Players follow the existing quests & story.
 - Complete Dungeon Level
+> There will be various gameplay in the dungeon, depending on the level of difficulty.
 - End Quest
+> Players can end quests even if they are not finished.
 
 ## Game Flow
 
