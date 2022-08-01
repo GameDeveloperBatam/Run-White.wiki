@@ -1,7 +1,7 @@
 # Executive Summary
 
 ## Game Concept
-2D Snake 
+Like the snake game in general, with the addition of stories and quests, making it more interactive.
 
 ## Genre & Platform
 Top-down 2D Windows PC
@@ -28,6 +28,9 @@ Asian
 > Players can end quests even if they are not finished.
 
 ## Game Flow
+
+![image](https://user-images.githubusercontent.com/58301147/182155658-c4c5acf5-dff9-46a3-92c7-9c87954e72e1.png)
+
 
 ## User Interface Flow
 
