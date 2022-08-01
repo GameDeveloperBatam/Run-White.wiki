@@ -143,7 +143,7 @@ public T ExampleMethod<T>(int exampleValue, bool haveValue)
 5. Namespace imports should be specified at the top of the file, outside of `namespace` declarations, and should be sorted alphabetically.
 6. Avoid more than one empty line at any time. For example, do not have two blank lines between members of a type.
 7. We use language keywords instead of BCL types (e.g. `int, string, float` instead of `Int32, String, Single`, etc) for both type references as well as method calls (e.g. `int.Parse` instead of `Int32.Parse`). See issue [Language or BCL types #13976](https://github.com/dotnet/runtime/issues/13976) for examples.
-8. We use PascalCasing to name all our constant local variables and fields. The only exception is for interop code where the constant value should exactly match the name and value of the code you are calling via interop.
+8. We use PascalCasing to name all our constant local variables and fields.
 9. We use PascalCasing for all method names, including local functions.
 10. We use `nameof(...)` instead of `"..."` whenever possible and relevant.
 11. Fields should be specified at the top within type declarations.
