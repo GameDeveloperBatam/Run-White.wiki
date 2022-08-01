@@ -7,7 +7,7 @@
 Top-down 2D Windows PC
 
 ## Target Audience
-10 - 25 Years Old
+7 - 20 Years Old
 Asian
 
 ## Project Scope
@@ -27,6 +27,11 @@ Asian
 ## Story
 
 ## Characters
+### Ella
+Main Character, Ella is a little snake whose body shape is flexible depending on how much food it eats.
+
+### Mr. Jack
+Informant, Mr. Jack is a lost man, he needs a magic stone to destroy the wall that has been blocking the way out.
 
 ## Locations
 
