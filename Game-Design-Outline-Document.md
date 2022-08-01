@@ -11,16 +11,27 @@ Top-down 2D Windows PC
 Asian
 
 ## Project Scope
+2 Months
 
 # Game Mechanics
+- Snake Eat
+- Quest 
+- Inventory
 
 ## Core Game Play
+- Find Quest 
+- Begin Quest
+- Complete Dungeon Level
+- End Quest
 
 ## Game Flow
 
 ## User Interface Flow
 
 ## Player Controls
+W A S D to move 
+Shift to run
+E to Interact
 
 # Game Elements
 
