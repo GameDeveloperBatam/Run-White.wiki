@@ -140,7 +140,7 @@ public T ExampleMethod<T>(int exampleValue, bool haveValue)
 2. We use `_camelCase` for internal and private fields and use `readonly` where possible. Prefix internal and private instance fields with `_`, and static fields with `s_`. When used on static fields, `readonly` should come after `static` (e.g. `static readonly` not `readonly static`). Public fields should be used sparingly and should use PascalCasing with no prefix when used.
 3. We avoid `this.` unless absolutely necessary.
 4. We always specify the visibility, even if it's the default (e.g. `private string _foo` not `string _foo`). Visibility should be the first modifier (e.g. `public abstract` not `abstract public`).
-5. Namespace imports should be specified at the top of the file, outside of `namespace` declarations, and should be sorted alphabetically, with the exception of `System.*` namespaces, which are to be placed on top of all others.
+5. Namespace imports should be specified at the top of the file, outside of `namespace` declarations, and should be sorted alphabetically.
 6. Avoid more than one empty line at any time. For example, do not have two blank lines between members of a type.
 7. We use language keywords instead of BCL types (e.g. `int, string, float` instead of `Int32, String, Single`, etc) for both type references as well as method calls (e.g. `int.Parse` instead of `Int32.Parse`). See issue [Language or BCL types #13976](https://github.com/dotnet/runtime/issues/13976) for examples.
 8. We use PascalCasing to name all our constant local variables and fields. The only exception is for interop code where the constant value should exactly match the name and value of the code you are calling via interop.
