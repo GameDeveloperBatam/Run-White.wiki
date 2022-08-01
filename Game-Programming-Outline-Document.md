@@ -1,6 +1,6 @@
 # Game Engine Software Specifications
 
-Unity 2020.3.0f1 LTS Release.
+**Unity 2020.3.0f1 LTS Version**.
 
 Link Download:
 - [Unity Hub](unityhub://2020.3.0f1/c7b5465681fb). if can't click, copy `unityhub://2020.3.0f1/c7b5465681fb` and paste to browser. <br>
