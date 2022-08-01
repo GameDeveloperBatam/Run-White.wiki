@@ -42,7 +42,22 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 - none
 
 # Engine Project Folder Hierarchy
-- none
+- Assets/
+    - Arts/
+        - Animations/
+            - Gameplay
+            - UI
+        - Fonts/
+        - Materials/
+        - Models/
+        - Sprites/
+            - Gameplay
+            - UI
+        - VFXs
+    - Data/
+        - Gameplay
+        - UI
+    - Editor/
 
 # Coding Standards & Guidelines
 
