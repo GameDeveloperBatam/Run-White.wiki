@@ -250,3 +250,26 @@ public class ExampleManager : MonoBehaviour
 ## Unity
 
 1. Open your ~favorite~ browser, copy the following `unityhub://2020.3.0f1/c7b5465681fb` and paste it, it will appear as shown below.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183488162-d48c5138-b845-4cb2-9e9b-f6098df28d78.png">
+</p>
+
+2. Click `Open Link`, after that it will automatically open **Unity Hub** and the **Unity Hub** display will look like the image below.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183488700-66b9c6c9-085c-40bf-a656-21c8e1fd96e1.png">
+</p>
+
+3. Click the `Install` button.
+
+## Github Desktop
+
+Note: assuming you already have Github Desktop.
+
+1. Open the **Github Desktop** app.
+2. Press `File -> Clone Repository` to clone the repository to local.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183492475-17463cd7-5f90-4dea-81f2-d875438d24de.png">
+</p>
+
+3. Select the repository to be cloned, then select the location where the repository will be placed.
+4. Press the `Clone` button to clone the repository.
