@@ -276,4 +276,16 @@ Note: assuming you already have Github Desktop.
 
 ## Unity Hub - Open Project
 
-1. 
+1. Open **Unity Hub**.
+2. Press the `down arrow` button.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183496960-68020141-d583-49b7-b1c8-b9ac3640971d.png">
+</p>
+
+3. Press the `add project from disk` button to add the project we have cloned using **Github Desktop**.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183497295-73622432-ce7e-4cbf-b718-c9840b309b74.png">
+</p>
+
+4. Find the location of the folder where we put the repository.
+5. If you have found it, double-click the folder to add the project or click the folder once, then press the `Add Project` button to add the project.
