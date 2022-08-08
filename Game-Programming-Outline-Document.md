@@ -220,4 +220,29 @@ public class ExampleManager : MonoBehaviour
 14. Make all internal and private types static or sealed unless derivation from them is required. As with any implementation detail, they can be changed if/when derivation is required in the future.
 
 # Project Setup Documentation
-- none
+
+## Unity Hub
+
+1. Open your ~favorite~ browser, copy the following `https://unity3d.com/get-unity/download` and paste it, it will appear as shown below.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183481500-50b60615-5609-41e6-9dbd-54b746885f04.png">
+</p>
+
+2. Press `Download Unity Hub` button to download **Unity Hub**.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183482130-2826312b-0b7b-40a8-914d-e5173b32a651.png">
+</p>
+
+3. After a successful download, open the file and it will appear as shown below.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183484826-718c5da8-7f7e-44f1-9f80-784672e00cf1.png">
+</p>
+
+4. Press `I Agree` to continue.
+5. Press the `Install` button to continue the installation.
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/54227429/183486299-79104f56-7ddb-427f-9287-9199c4770fca.png">
+</p>
+
+6. Wait until the installation is complete.
+7. Once the installation is complete, **Unity Hub** is ready to use.
