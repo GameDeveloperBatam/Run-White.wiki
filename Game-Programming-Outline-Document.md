@@ -42,6 +42,9 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 - none
 
 # Engine Project Folder Hierarchy
+
+## Folder Hierarchy Structure
+
 ```
 Assets
 +---Arts
@@ -76,6 +79,12 @@ Assets
 |   \---Musics
 |   \---SFXs
 +---StreamingAssets
+```
+
+## Scene Hierarchy Structure
+
+```
+
 ```
 
 # Coding Standards & Guidelines
