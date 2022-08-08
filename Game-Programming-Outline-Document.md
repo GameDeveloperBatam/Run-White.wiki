@@ -265,9 +265,7 @@ public class ExampleManager : MonoBehaviour
 
 3. Click the `Install` button.
 
-## Github Desktop
-
-### Clone Repository
+## Github Desktop    - Clone Repository
 
 Note: assuming you already have Github Desktop.
 
@@ -280,6 +278,4 @@ Note: assuming you already have Github Desktop.
 3. Select the repository to be cloned, then select the location where the repository will be placed.
 4. Press the `Clone` button to clone the repository.
 
-## Unity Hub
-
-### Open Project
+## Unity Hub    - Open Project
