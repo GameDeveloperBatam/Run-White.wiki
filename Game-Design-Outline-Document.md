@@ -43,6 +43,26 @@ Asian
 
 ## Story
 Ella, a little snake who got lost because of the disaster that attacked her village. he must search for the village and its family who disappeared.
+### Chapter #1 - The Strangers
+Main Objective : Find 5 Magic Stone to Blow up the way out  
+
+Quest : 
+
+1. Eat 10 Egg to Get 1 Magic stone
+2. Eat 15 Egg and 1 Rat to Get 2 Magic Stone
+3. Eat 5 Rat to Get 3 Magic Stone
+4. Give stone to Mr. Jack
+
+### Chapter #2 - New Friend
+Main Objective : Get 5 Gift from make friends with anyone by helping them  
+
+Quest :  
+
+1. Eat 10 Egg and 5 Apple to Get 1 Gift from Mr. Clown
+2. Eat 10 Apple to Get 1 Gift from Mr. Clown
+3. Eat 10 Apple and 2 Rats to Get 1 Gift from Mr. Clown
+
+
 
 ## Characters
 ### Ella
@@ -50,6 +70,9 @@ Main Character, Ella is a little snake whose body shape is flexible depending on
 
 ### Mr. Jack
 Informant, Mr. Jack is a lost man, he needs a magic stone to destroy the wall that has been blocking the way out.
+
+### Mr. Clown
+Clown, who will reward you for helping him find some eggs
 
 ## Locations
 
