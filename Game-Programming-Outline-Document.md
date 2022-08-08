@@ -221,9 +221,7 @@ public class ExampleManager : MonoBehaviour
 
 # Project Setup Documentation
 
-## Unity Hub
-
-### Installation
+## Unity Hub - Installation
 
 1. Open your ~favorite~ browser, copy the following `https://unity3d.com/get-unity/download` and paste it, it will appear as shown below.
 <p align="center">
@@ -249,9 +247,7 @@ public class ExampleManager : MonoBehaviour
 6. Wait until the installation is complete.
 7. Once the installation is complete, **Unity Hub** is ready to use.
 
-## Unity Editor
-
-### Installation
+## Unity Editor - Installation
 
 1. Open your ~favorite~ browser, copy the following `unityhub://2020.3.0f1/c7b5465681fb` and paste it, it will appear as shown below.
 <p align="center">
@@ -265,7 +261,7 @@ public class ExampleManager : MonoBehaviour
 
 3. Click the `Install` button.
 
-## Github Desktop    - Clone Repository
+## Github Desktop - Clone Repository
 
 Note: assuming you already have Github Desktop.
 
@@ -278,4 +274,6 @@ Note: assuming you already have Github Desktop.
 3. Select the repository to be cloned, then select the location where the repository will be placed.
 4. Press the `Clone` button to clone the repository.
 
-## Unity Hub    - Open Project
+## Unity Hub - Open Project
+
+1. 
