@@ -7,6 +7,7 @@ Meeting Repository
 [Youtube Video](https://youtu.be/i8SMb1Boxkw)
 
 ## Second Week
+8 August 2022
+
 [Presentation Slides TODO]()
 [Youtube Video](https://youtu.be/c9g0be89gFA)
-8 August 2022
