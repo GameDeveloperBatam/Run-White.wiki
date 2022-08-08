@@ -17,6 +17,8 @@ Asian
 - Snake Eat
 - Quest 
 - Inventory
+- Dialog NPC
+- Unlock Level
 
 ## Core Game Play
 ![image](https://user-images.githubusercontent.com/58301147/182114400-73bd2e12-d2b1-4fbc-bd44-49225192a234.png)
@@ -41,6 +43,17 @@ Asian
 
 # Game Elements
 
+## Characters
+### Ella
+Main Character, Ella is a little snake whose body shape is flexible depending on how much food it eats.
+
+### Mr. Jack
+Informant, Mr. Jack is a lost man, he needs a magic stone to destroy the wall that has been blocking the way out.
+
+### Mr. Clown
+Clown, who will reward you for helping him find some eggs
+
+
 ## Story
 Ella, a little snake who got lost because of the disaster that attacked her village. he must search for the village and its family who disappeared.
 ### Chapter #1 - The Strangers
@@ -62,18 +75,34 @@ Quest :
 2. Eat 10 Apple to Get 1 Gift from Mr. Clown
 3. Eat 10 Apple and 2 Rats to Get 1 Gift from Mr. Clown
 
-
-
-## Characters
-### Ella
-Main Character, Ella is a little snake whose body shape is flexible depending on how much food it eats.
-
-### Mr. Jack
-Informant, Mr. Jack is a lost man, he needs a magic stone to destroy the wall that has been blocking the way out.
-
-### Mr. Clown
-Clown, who will reward you for helping him find some eggs
+## Items Behavior
+Note : the value might changes by balancing stage
+### Eggs 
+- Consumable Item 
+- Not Moving
+- Make 10% Longer
+### Apple
+- Consumable Item
+- Not Moving
+- Make 30% Faster
+- Make 10% Longer
+### Rats
+- Consumable Item
+- Moving
+- Make 30% Faster
+- Make 20% Longer
+### Magic Stone
+- Get 5 stone and give to Mr. Jack To unlock Chapter 2
+### Gift
+- Get 5 Gift and Give to your new friend to make a friend
 
 ## Locations
+1. Chapter #1 - The Stranger
+- Dark
+- Lonely
+
+2. Chapter #2 - New Friend
+- Colorful
+- Cheerful
 
 ## Levels Overview
