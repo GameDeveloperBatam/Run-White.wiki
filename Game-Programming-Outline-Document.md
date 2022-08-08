@@ -84,7 +84,7 @@ Assets
 ## Scene Hierarchy Structure
 
 ```
-
+WIP
 ```
 
 # Coding Standards & Guidelines
