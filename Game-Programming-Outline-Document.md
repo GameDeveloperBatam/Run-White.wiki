@@ -246,3 +246,7 @@ public class ExampleManager : MonoBehaviour
 
 6. Wait until the installation is complete.
 7. Once the installation is complete, **Unity Hub** is ready to use.
+
+## Unity
+
+1. Open your ~favorite~ browser, copy the following `unityhub://2020.3.0f1/c7b5465681fb` and paste it, it will appear as shown below.
