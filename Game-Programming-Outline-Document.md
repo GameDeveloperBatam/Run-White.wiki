@@ -289,3 +289,4 @@ Note: assuming you already have Github Desktop.
 
 4. Find the location of the folder where we put the repository.
 5. If you have found it, double-click the folder to add the project or click the folder once, then press the `Add Project` button to add the project.
+6. When finished adding the project, the project will appear in the **Projects Unity Hub** and we can click on the project to open the Project.
