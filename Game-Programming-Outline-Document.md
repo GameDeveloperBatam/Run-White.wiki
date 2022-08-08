@@ -88,6 +88,8 @@ Coding conventions serve the following purposes:
 - They facilitate copying, changing, and maintaining the code.
 - They demonstrate C# best practices.
 
+---
+
 ### Naming conventions
 
 There are several naming conventions to consider when writing C# code.
@@ -175,6 +177,8 @@ public T ExampleMethod<T>(int exampleValue, bool haveValue)
 {
 }
 ```
+
+---
 
 ### Comments conventions
 
