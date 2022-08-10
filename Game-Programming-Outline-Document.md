@@ -49,28 +49,60 @@ Generally content developed with Unity can run pretty much everywhere. How well 
 Assets
 +---Arts
 |   \---Animations
-|       +---Gameplay
-|       +---UI
+|       \---Gameplay
+|           \---Player
+|               +---Player.controller
+|               \---Casting
+|                   +---Casting_Fire-Player.anim
+|                   +---Casting_Water-Player.anim
+|               \---Idle
+|                   +---Idle_Left-Player.anim
+|                   +---Idle_Right-Player.anim
+|           \---Enemy
+|               \---Titan
+|                   +---Titan.controller
+|                   \---Idle
+|                       +---Idle_Left-Titan.anim
+|                       +---Idle_Right-Titan.anim
+|               \---Slime
+|                   \---Water
+|                       +---Water_Slime.controller
+|                       \---Idle
+|                           +---Idle_Left-Water_Slime.anim
+|                           +---Idle_Right-Water_Slime.anim
+|                   \---Fire
+|                       +---Fire_Slime.controller
+|       \---UI
 |   \---Fonts
 |   \---Materials
 |   \---Models
 |   \---Sprites
-|       +---Gameplay
-|       +---UI
+|       \---Gameplay
+|           \---Player
+|           \---Enemy
+|       \---UI
 |   \---Textures
 |   \---VFXs
 +---Data                # contains ScriptableObjects
-|   +---Gameplay
-|   +---UI
+|   \---Gameplay
+|       \---Player
+|           \---Status
+|           \---Elements
+|       \---Enemy
+|   \---UI
 +---Editor
 +---External            # contains third party plugins
 +---Plugins             # contains native scripts.
 +---Prefabs
+|   \---Gameplay
+|       \---Player
+|       \---Enemy
+|   \---UI
 +---Scenes
 +---Scripts
 |   \---Runtime
-|       +---Gameplay
-|       +---UI
+|       \---Gameplay
+|       \---UI
 |   \---Helpers
 |   \---Test
 +---ScriptTemplates
@@ -84,7 +116,24 @@ Assets
 ## Scene Hierarchy Structure
 
 ```
-Work in process
+Scene
++---Cameras
+|   +---MainCamera
++---Managers
++---Helpers
++---World
+|   \---Lights
+|   \---Environments
+|   \---Player
++---Testing
++---UI
+|   \---MainCanvas
+|   +---EventSystem
++---DontDestroyOnLoad
+|   \---Managers
+|   \---Helpers
+|   \---UI
+|       \---Canvas
 ```
 
 # Coding Standards & Guidelines
