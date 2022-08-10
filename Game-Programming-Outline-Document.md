@@ -279,8 +279,26 @@ public class ExampleManager : MonoBehaviour
 
 ### Namespace
 
+All classes and extensions must be in a namespace, where the namespace name is `CompanyName.ProjectName.SceneName`
+
+```cs
+namespace GameDeveloperBatam.RunWhite.Gameplay
+{
+    public class GameManager : MonoBehaviour
+    {
+    }
+} 
 ```
-Work in process
+
+for certain cases such as testing scripts, add `.Testing` at the end of the namespace
+
+```cs
+namespace GameDeveloperBatam.RunWhite.Gameplay.Testing
+{
+    public class GameManager : MonoBehaviour
+    {
+    }
+} 
 ```
 
 ---
