@@ -11,3 +11,7 @@ Meeting Repository
 
 [Presentation Slides TODO]()
 [Youtube Video](https://youtu.be/c9g0be89gFA)
+
+11 August 2022
+[Excalidraw Slides](https://docs.google.com/presentation/d/1icAc2cmYbTatP5XeyN9XBXg5pZ5OohX9yboyEIEly5s/edit?usp=sharing)
+[Youtube Video]()
