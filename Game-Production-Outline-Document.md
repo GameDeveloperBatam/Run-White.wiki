@@ -9,6 +9,9 @@ Link Gdrive : https://drive.google.com/drive/folders/1v_ifVe4QQEIZ_yoBUjPkU-nN0k
     - SFX
     - BGM
 
+# itch.io Page
+https://game-developer-batam.itch.io/run-white
+
 # Scheduling
  - Weekly Meeting : Monday 8:00-9:00 PM +7 GMT
  - Pair work : Wednesday and Thursday 8:00-9:00 PM +7 GMT (Optional)
