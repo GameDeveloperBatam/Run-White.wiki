@@ -1,0 +1,36 @@
+# Pair works Schedule #1
+1. Production ( @JA @kemaswara @Pin )
+-  Rabu Jam 8 tanggal 14
+    Pembahasan :
+    - Github Readme
+    - itch.io page Readme
+    - Organization Readme
+
+2. Programming ( @Stev @jackson )
+    Pembahasan :
+    - Snake Controller
+    - Snake Eat
+
+3. Art ( @won @Umi @Rifkie )
+    Pembahasan :
+    - Snake dialogue character concept
+
+4. Game Design  ( @Pin @Sand )
+
+# Pair works Schedule #2
+1. Production ( @JA @kemaswara @Pin )
+-  Rabu Jam 8 tanggal 17
+    Pembahasan :
+    - Audio
+    - Issue Description + backlog
+
+2. Programming ( @Stev @Johan Fayt @Key )
+-   [Butuh konfirmasi]
+
+3. Art ( @won @Umi )
+-  [Butuh konfirmasi]
+
+4. Game Design  ( @Pin @Sand )
+-  Jam 8 Tanggal 16
+    - Finishing Story
+    - Start Wireframe
