@@ -36,24 +36,82 @@
     - Start Wireframe
 
 # Pair session Week #3
-pre-planning:
+## 1. Game Design : 24 August 2022 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+- What are the objectives to accomplish within the pair session?
+  - Outline list of assets to be made
+  - Create audio assets based on the list
+  - Make sure audio assets follow specifications
 
-What issue is going to be tackled?
-    What are the objectives to accomplish within the pair session?
-Issue: #16 Game play SFX Asset
-    Objective:
-    - Outline list of assets to be made
-    -Create audio assets based on the list
-    -Make sure audio assets follow specifications
-post-review:
-What went well?
-    * Became more accustomed to the ModBox tooling
-    * Result of audio assets fulfill validation goals
-What was accomplished?
-    * 8 game ready audio SFX assets
-What could have gone better?
-    * Spent too much time than the allocated time of 2 hours
-What's next?
-    [Continue to next issue?] or [Continue this issue]
+**Post-review**
+- What went well?
+  - Became more accustomed to the ModBox tooling
+  - Result of audio assets fulfill validation goals
+- What was accomplished?
+  - 8 game ready audio SFX assets
+- What could have gone better?
+  - Spent too much time than the allocated time of 2 hours
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
 
+## 2. Production : 28 August 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+- What are the objectives to accomplish within the pair session?
+  - Outline list of assets to be made
+  - Create audio assets based on the list
+  - Make sure audio assets follow specifications
 
+**Post-review**
+- What went well?
+  - Became more accustomed to the ModBox tooling
+  - Result of audio assets fulfill validation goals
+- What was accomplished?
+  - 8 game ready audio SFX assets
+- What could have gone better?
+  - Spent too much time than the allocated time of 2 hours
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
+
+## 3. Art : 28 August 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+- What are the objectives to accomplish within the pair session?
+  - Outline list of assets to be made
+  - Create audio assets based on the list
+  - Make sure audio assets follow specifications
+
+**Post-review**
+- What went well?
+  - Became more accustomed to the ModBox tooling
+  - Result of audio assets fulfill validation goals
+- What was accomplished?
+  - 8 game ready audio SFX assets
+- What could have gone better?
+  - Spent too much time than the allocated time of 2 hours
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
+
+## 4. Programming : 28 August 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+- What are the objectives to accomplish within the pair session?
+  - Outline list of assets to be made
+  - Create audio assets based on the list
+  - Make sure audio assets follow specifications
+
+**Post-review**
+- What went well?
+  - Became more accustomed to the ModBox tooling
+  - Result of audio assets fulfill validation goals
+- What was accomplished?
+  - 8 game ready audio SFX assets
+- What could have gone better?
+  - Spent too much time than the allocated time of 2 hours
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
