@@ -1,4 +1,4 @@
-# Pair works week #1
+# Pair session week #1
 1. Production ( @JA @kemaswara @Pin )
 -  Rabu Jam 8 tanggal 14
     Pembahasan :
@@ -17,7 +17,7 @@
 
 4. Game Design  ( @Pin @Sand )
 
-# Pair works Week #2
+# Pair session Week #2
 1. Production ( @JA @kemaswara @Pin )
 -  Rabu Jam 8 tanggal 17
     Pembahasan :
@@ -25,10 +25,10 @@
     - Issue Description + backlog
 
 2. Programming ( @Stev @Johan Fayt @Key )
--   [Butuh konfirmasi]
+-   No pair session on this week
 
 3. Art ( @won @Umi )
--  [Butuh konfirmasi]
+-  No pair session on this week
 
 4. Game Design  ( @Pin @Sand )
 -  Jam 8 Tanggal 16
