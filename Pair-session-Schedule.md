@@ -37,11 +37,12 @@
 
 # Pair session Week #3
 pre-planning:
+
 What issue is going to be tackled?
     What are the objectives to accomplish within the pair session?
 Issue: #16 Game play SFX Asset
     Objective:
-    -Outline list of assets to be made
+    - Outline list of assets to be made
     -Create audio assets based on the list
     -Make sure audio assets follow specifications
 post-review:
