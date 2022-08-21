@@ -35,4 +35,8 @@
     - Finishing Story
     - Start Wireframe
 
-# Pair works Week #3
+# Pair session Week #3
+pre-planning:
+What issue is going to be tackled?
+    What are the objectives to accomplish within the pair session?
+
