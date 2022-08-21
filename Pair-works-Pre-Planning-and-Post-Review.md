@@ -1,4 +1,4 @@
-# Pair works Schedule #1
+# Pair works week #1
 1. Production ( @JA @kemaswara @Pin )
 -  Rabu Jam 8 tanggal 14
     Pembahasan :
@@ -17,7 +17,7 @@
 
 4. Game Design  ( @Pin @Sand )
 
-# Pair works Schedule #2
+# Pair works Week #2
 1. Production ( @JA @kemaswara @Pin )
 -  Rabu Jam 8 tanggal 17
     Pembahasan :
@@ -34,3 +34,5 @@
 -  Jam 8 Tanggal 16
     - Finishing Story
     - Start Wireframe
+
+# Pair works Week #3
