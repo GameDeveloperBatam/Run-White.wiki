@@ -39,11 +39,22 @@
 ## 1. Game Design : 24 August 2022 8:00 PM
 **Pre-Planning**
 - What **issue** is going to be tackled?
-  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+  - [Issue: #23 Dungeon Gameplay Design](https://github.com/GameDeveloperBatam/Run-White/issues/23)
+  - [Issue: #17 Gameplay UI WireFrame](https://github.com/GameDeveloperBatam/Run-White/issues/17)
+  - [Issue: #18 Gameplay UI WireFrame](https://github.com/GameDeveloperBatam/Run-White/issues/18)
 - What are the objectives to accomplish within the pair session?
-  - Outline list of assets to be made
-  - Create audio assets based on the list
-  - Make sure audio assets follow specifications
+  -Dungeon Gameplay Design
+      * Buat Outline Sesuai Story
+      * Eksekusi di Excalidraw
+      * Masukkan ke github wiki
+  -Main Menu UI Wireframe
+       * Buat Outline Design
+      * Eksekusi di Figma
+      * Masukkan ke github wiki
+  -Gameplay UI wireframe
+      * Buat Outline Design
+      * Eksekusi di Figma
+      * Masukkan ke github wiki
 
 **Post-review**
 - What went well?
@@ -79,11 +90,11 @@
 ## 3. Art : 28 August 8:00 PM
 **Pre-Planning**
 - What **issue** is going to be tackled?
-  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+  - [Issue: #9 Ella Asset](https://github.com/GameDeveloperBatam/Run-White/issues/9)
+  - [Issue: #10 Gameplay Background 1 Asset ](https://github.com/GameDeveloperBatam/Run-White/issues/10)
 - What are the objectives to accomplish within the pair session?
-  - Outline list of assets to be made
-  - Create audio assets based on the list
-  - Make sure audio assets follow specifications
+  - draft Ella dan Finishing Ella
+  - draft background gameplay 1 dan finishing background gameplay 1
 
 **Post-review**
 - What went well?
@@ -99,11 +110,12 @@
 ## 4. Programming : 28 August 8:00 PM
 **Pre-Planning**
 - What **issue** is going to be tackled?
-  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+  - [Issue: #1 Snake Controller Mechanics](https://github.com/GameDeveloperBatam/Run-White/issues/1)
+  - [Issue: #5 Snake Eat Mechanic](https://github.com/GameDeveloperBatam/Run-White/issues/5)
 - What are the objectives to accomplish within the pair session?
-  - Outline list of assets to be made
-  - Create audio assets based on the list
-  - Make sure audio assets follow specifications
+  - Death system masih belum jalan kalau dia collide dengan body sendiri dan Wall
+  - Rat AI random direction dan harusnya gk tembus ke collider
+  - pada saat eat object tapi proses penambahan panjang pada body masih harus di tweak
 
 **Post-review**
 - What went well?
