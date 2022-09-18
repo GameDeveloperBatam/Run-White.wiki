@@ -127,3 +127,79 @@
   - Spent too much time than the allocated time of 2 hours
 - What's Next
   - [Continue to next issue?] or [Continue this issue]
+
+# Pair session Week #4
+## 1. Game Design : 18 September 2022 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - Issue#25 User Interface Diagram
+- What are the objectives to accomplish within the pair session?
+  - UI Flow from game start until End
+ 
+**Post-review**
+- What went well?
+  - 
+- What was accomplished?
+  - 
+- What could have gone better?
+  - 
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
+
+## 2. Production : 28 August 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #16 Game play SFX Asset](https://github.com/GameDeveloperBatam/Run-White/issues/16)
+- What are the objectives to accomplish within the pair session?
+  - Outline list of assets to be made
+  - Create audio assets based on the list
+  - Make sure audio assets follow specifications
+
+**Post-review**
+- What went well?
+  - 
+- What was accomplished?
+  - 
+- What could have gone better?
+  - 
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
+
+## 3. Art : 14 September 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #9 Ella Asset] Waiting review
+  - [Issue: #34 Character Dialogue Asset]
+- What are the objectives to accomplish within the pair session?
+  - Finishing all expression
+
+**Post-review**
+- What went well?
+  - 
+- What was accomplished?
+  - 
+- What could have gone better?
+  - 
+- What's Next
+  - [Continue to next issue?] or [Continue this issue]
+
+## 4. Programming : 14 September 8:00 PM
+**Pre-Planning**
+- What **issue** is going to be tackled?
+  - [Issue: #1 Snake Controller Mechanics](https://github.com/GameDeveloperBatam/Run-White/issues/1)
+  - [Issue: #5 Snake Eat Mechanic](https://github.com/GameDeveloperBatam/Run-White/issues/5)
+- What are the objectives to accomplish within the pair session?
+  - Death system masih belum jalan kalau dia collide dengan body sendiri dan Wall
+  - Rat AI random direction dan harusnya gk tembus ke collider
+  - pada saat eat object tapi proses penambahan panjang pada body masih harus di tweak
+
+**Post-review**
+- What went well?
+  - Issue #1 Done
+  - Issue #5 Sisa rat behaviour
+- What was accomplished?
+  - 
+- What could have gone better?
+  - Visual studio code live sharing gk jalan
+- What's Next
+  - [Continue to next issue]
