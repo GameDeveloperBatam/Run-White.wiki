@@ -55,6 +55,7 @@ Clown, who will reward you for helping him find some eggs
 
 
 ## Story
+https://cdn.discordapp.com/attachments/1005782878904402060/1008731778615357510/Ella-Indo.pdf
 Ella, a little snake who got lost because of the disaster that attacked her village. he must search for the village and its family who disappeared.
 ### Chapter #1 - The Strangers
 Quest : 
