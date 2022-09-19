@@ -169,19 +169,19 @@
 **Pre-Planning**
 - What **issue** is going to be tackled?
   - [Issue: #9 Ella Asset] Waiting review
-  - [Issue: #34 Character Dialogue Asset]
+  - [Issue: #34 Character Dialogue Asset] 
 - What are the objectives to accomplish within the pair session?
-  - Finishing all expression
+  - Finishing all expression [Ella]
 
 **Post-review**
 - What went well?
-  - 
+  - Ella expressions done
 - What was accomplished?
-  - 
+  - Ella expressions done
 - What could have gone better?
-  - 
+  - Too much assets
 - What's Next
-  - [Continue to next issue?] or [Continue this issue]
+  - [Continue this issue] Issue #34
 
 ## 4. Programming : 14 September 8:00 PM
 **Pre-Planning**
@@ -195,11 +195,11 @@
 
 **Post-review**
 - What went well?
+
+- What was accomplished?
   - Issue #1 Done
   - Issue #5 Sisa rat behaviour
-- What was accomplished?
-  - 
 - What could have gone better?
-  - Visual studio code live sharing gk jalan
+  - Visual studio code live sharing not working
 - What's Next
   - [Continue to next issue]
